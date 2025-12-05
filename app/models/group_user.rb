@@ -1,0 +1,8 @@
+class GroupUser < ApplicationRecord
+  self.table_name = "Group_User"
+  self.primary_key = nil
+
+  belongs_to :group, foreign_key: "groups_id"
+  belongs_to :user, foreign_key: "users_id"
+end
+
